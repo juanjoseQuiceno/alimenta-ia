@@ -1,6 +1,6 @@
 # Informe de métricas (generado por `python -m src.informe`)
 
-Resultado pytest: `20 passed in 1.80s`
+Resultado pytest: `20 passed in 1.82s`
 
 | Indicador | Valor obtenido | Meta | Cumple |
 |---|---|---|---|
